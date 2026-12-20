@@ -1,26 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sou-accessories.github.io/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://sou-accessories.github.io/products</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/bundles</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/offers</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-01</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-02</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-03</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-04</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-05</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-06</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-07</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-08</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-09</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-10</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-11</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/S-12</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-01</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-02</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-04</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-05</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-07</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-08</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-09</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-10</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-100</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-101</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-103</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-104</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-105</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-106</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-107</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-108</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-109</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-11</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-12</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-13</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -31,7 +30,6 @@
   <url><loc>https://sou-accessories.github.io/product/MS-18</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-19</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-20</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-21</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-22</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-23</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-24</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -48,7 +46,6 @@
   <url><loc>https://sou-accessories.github.io/product/MS-35</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-36</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-37</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/MS-38</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-39</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-40</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-41</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -109,6 +106,15 @@
   <url><loc>https://sou-accessories.github.io/product/MS-97</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-98</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/MS-99</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-100</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-101</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-103</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-104</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-105</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-106</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-107</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-108</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-109</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-13</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-14</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-15</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -116,7 +122,6 @@
   <url><loc>https://sou-accessories.github.io/product/S-17</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-18</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-19</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sou-accessories.github.io/product/S-20</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-21</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-22</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-23</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -133,6 +138,9 @@
   <url><loc>https://sou-accessories.github.io/product/S-34</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-35</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/product/S-36</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-08</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-21</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/product/MS-38</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-01</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-02</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-03</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -142,4 +150,7 @@
   <url><loc>https://sou-accessories.github.io/bundle/B-07</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-08</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-09</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/products</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/bundles</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/offers</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
