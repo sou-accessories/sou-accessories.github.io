@@ -142,4 +142,9 @@
   <url><loc>https://sou-accessories.github.io/bundle/B-07</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-08</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sou-accessories.github.io/bundle/B-09</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sou-accessories.github.io/collection/everyday</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sou-accessories.github.io/collection/gift</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sou-accessories.github.io/collection/evening</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sou-accessories.github.io/collection/names</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sou-accessories.github.io/collection/fresh</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
